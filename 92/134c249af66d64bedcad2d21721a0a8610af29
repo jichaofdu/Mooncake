@@ -1,0 +1,37 @@
+mooncake-store/src/real_client.cpp
+  s_8a3ee4749a24b3::t_7fdf3ee429f702 1019,1026,1039,1610,1695-1696,1701-1702,1849-1850,1888
+mooncake-store/src/file_storage.cpp
+  s_8a3ee4749a24b3::t_7fdf3ee429f702 1106-1111
+mooncake-integration/store/store_py.cpp
+  s_8a3ee4749a24b3::t_7fdf3ee429f702 2466-2467,2484,2498-2499,2540-2541
+mooncake-store/include/real_client.h
+  s_8a3ee4749a24b3::t_f1fa811f2b6b5e 695
+  s_8a3ee4749a24b3::t_7fdf3ee429f702 110-111,1455
+mooncake-store/include/storage_backend.h
+  s_8a3ee4749a24b3::t_7fdf3ee429f702 237-239
+mooncake-store/include/pyclient.h
+  s_8a3ee4749a24b3::t_7fdf3ee429f702 351-352
+mooncake-store/include/client_service.h
+  s_8a3ee4749a24b3::t_fc3cca6d00760f 828-832
+mooncake-store/tests/file_storage_promotion_test.cpp
+  s_8a3ee4749a24b3::t_f1fa811f2b6b5e 323-324
+  s_8a3ee4749a24b3::t_2ddeb08b421429 26-27,76,152,270-322,325-331
+mooncake-store/include/dummy_client.h
+  s_8a3ee4749a24b3::t_7fdf3ee429f702 40-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "92134c249af66d64bedcad2d21721a0a8610af29",
+  "prompts": {},
+  "sessions": {
+    "s_8a3ee4749a24b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b47-4ba5-7ee1-afe5-b9e4cfe7031f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yiyue.jc <yiyue.jc@antgroup.com>"
+    }
+  }
+}
