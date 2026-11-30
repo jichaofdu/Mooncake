@@ -1,0 +1,32 @@
+mooncake-store/tests/storage_heartbeat_control_test.cpp
+  s_8a3ee4749a24b3::t_f1fa811f2b6b5e 146-147,153,170-171
+mooncake-store/src/client_service.cpp
+  s_8a3ee4749a24b3::t_f1fa811f2b6b5e 5675,5678
+docs/superpowers/plans/2026-11-30-ant-v0314-port.md
+  s_8a3ee4749a24b3::t_171e9b53a1dc38 27-29,32-34,37-39,42-44,51-52,67,69-77
+  s_8a3ee4749a24b3::t_afba197d367d15 23-24,47-48,53-63
+  s_8a3ee4749a24b3::t_82df72861c7b83 64-66,68
+ant-build/MIGRATION-v0.3.14.md
+  s_8a3ee4749a24b3::t_10b3f7c5037534 1-3,5-29
+  s_8a3ee4749a24b3::t_171e9b53a1dc38 4,30-64
+ant-build/README.txt
+  s_8a3ee4749a24b3::t_1ed74bafd7ab3a 85,88,92-93
+mooncake-store/src/CMakeLists.txt
+  s_8a3ee4749a24b3::t_b3d6acab37f534 377-379,382-384,478-481,490-491,499-502
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "848b48c51d37207d7460e6e582b0564b49466d68",
+  "prompts": {},
+  "sessions": {
+    "s_8a3ee4749a24b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b47-4ba5-7ee1-afe5-b9e4cfe7031f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yiyue.jc <yiyue.jc@antgroup.com>"
+    }
+  }
+}
