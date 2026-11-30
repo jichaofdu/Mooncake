@@ -1,0 +1,32 @@
+mooncake-store/tests/storage_heartbeat_control_test.cpp
+  s_8a3ee4749a24b3::t_b8382d82bc7c4e 1-108,139-184,187-189
+  s_8a3ee4749a24b3::t_67cb493de882d5 109-138,185-186
+mooncake-store/tests/CMakeLists.txt
+  s_8a3ee4749a24b3::t_2e470ac22d45d8 40-51
+mooncake-store/include/storage_heartbeat_control.h
+  s_8a3ee4749a24b3::t_7b54386ec1a200 1-30
+mooncake-store/src/client_service.cpp
+  s_8a3ee4749a24b3::t_2e470ac22d45d8 9,5603,5671-5691
+  s_8a3ee4749a24b3::t_822b7d4413e52f 5692
+mooncake-store/src/storage_heartbeat_control.cpp
+  s_8a3ee4749a24b3::t_7b54386ec1a200 1-2,6,14,24,32,34
+  s_8a3ee4749a24b3::t_31b1668ff225bb 3-5,7-13,15-23,25-31,33
+mooncake-store/src/CMakeLists.txt
+  s_8a3ee4749a24b3::t_2e470ac22d45d8 111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "61374b9dad55a4a1c05e08ac54a6d6c26a94442c",
+  "prompts": {},
+  "sessions": {
+    "s_8a3ee4749a24b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b47-4ba5-7ee1-afe5-b9e4cfe7031f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yiyue.jc <yiyue.jc@antgroup.com>"
+    }
+  }
+}
