@@ -1,0 +1,19 @@
+.gitattributes
+  s_8a3ee4749a24b3::t_05cedd1af9fb10 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f10842b85929910c6ed836d52aa7de19f87d10aa",
+  "prompts": {},
+  "sessions": {
+    "s_8a3ee4749a24b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b47-4ba5-7ee1-afe5-b9e4cfe7031f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yiyue.jc <yiyue.jc@antgroup.com>"
+    }
+  }
+}
