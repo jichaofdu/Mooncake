@@ -1,0 +1,39 @@
+mooncake-store/tests/evictor_test.cpp
+  s_8a3ee4749a24b3::t_f21d71cb6ac91a 402-407,412-415
+  s_8a3ee4749a24b3::t_058bb2664ea561 146-157,162-171,231-250,325-327,330-331,334-344,349-380,387-392,394-395,397-398,400
+  s_8a3ee4749a24b3::t_873324db2fc7d1 158-161,328-329,346-348,408-411
+  s_8a3ee4749a24b3::t_8cd5ef1d8d0b00 215-217,332-333,345,381-386
+  s_8a3ee4749a24b3::t_122c1c17b960a5 251-324
+  s_8a3ee4749a24b3::t_2f83bc7b45e1ea 218,393,396,399,401,416
+mooncake-store/src/master_service.cpp
+  s_8a3ee4749a24b3::t_8261cf61627cc6 171-176,197
+mooncake-store/src/eviction/evictor.cpp
+  s_8a3ee4749a24b3::t_873324db2fc7d1 315-317,323,326-334
+  s_8a3ee4749a24b3::t_8261cf61627cc6 44-59,91-92,96-97,104-105,110-114,131-133,153-156,219-225,313-314
+  s_8a3ee4749a24b3::t_8b3b505225ffbc 312
+  s_8a3ee4749a24b3::t_8a4ce33c8abddc 26-43,226-231,254-255,308-309,335-344
+mooncake-store/include/eviction/policy.h
+  s_8a3ee4749a24b3::t_8261cf61627cc6 62-69
+mooncake-store/include/eviction/observer.h
+  s_8a3ee4749a24b3::t_f559466a2c9749 8,10,20,28,35-37,42-44,49
+  s_8a3ee4749a24b3::t_122c1c17b960a5 27,29-34,41,50
+  s_8a3ee4749a24b3::t_230e0c4147421f 26
+mooncake-store/include/eviction/evictor.h
+  s_8a3ee4749a24b3::t_a445be32ed70b9 12-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b9c67e52f15438535386268a048ab738931d5264",
+  "prompts": {},
+  "sessions": {
+    "s_8a3ee4749a24b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b47-4ba5-7ee1-afe5-b9e4cfe7031f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yiyue.jc <yiyue.jc@antgroup.com>"
+    }
+  }
+}
