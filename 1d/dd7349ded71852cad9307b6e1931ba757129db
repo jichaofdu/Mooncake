@@ -1,0 +1,43 @@
+ant-build/client.amd64.Dockerfile.dockerignore
+  s_8a3ee4749a24b3::t_e22de56f06e18d 10-11
+  s_8a3ee4749a24b3::t_05cedd1af9fb10 1-9,12-13
+ant-build/master.amd64.Dockerfile
+  s_8a3ee4749a24b3::t_05cedd1af9fb10 1-53
+ant-build/client.amd64.Dockerfile
+  s_8a3ee4749a24b3::t_05cedd1af9fb10 1-52
+ant-build/client.arm64.Dockerfile
+  s_8a3ee4749a24b3::t_05cedd1af9fb10 1-52
+ant-build/master.amd64.Dockerfile.dockerignore
+  s_8a3ee4749a24b3::t_05cedd1af9fb10 1-9,12-13
+  s_8a3ee4749a24b3::t_e22de56f06e18d 10-11
+mooncake_installer.sh
+  s_8a3ee4749a24b3::t_05cedd1af9fb10 1-20
+ant-build/master.arm64.Dockerfile.dockerignore
+  s_8a3ee4749a24b3::t_e22de56f06e18d 10-11
+  s_8a3ee4749a24b3::t_05cedd1af9fb10 1-9,12-13
+ant-build/README.txt
+  s_8a3ee4749a24b3::t_8b7e804ba4b2ae 21-22
+  s_8a3ee4749a24b3::t_e22de56f06e18d 1-18,20,23-28,33-94
+  s_8a3ee4749a24b3::t_dedb17e1b72483 19,29-32
+ant-build/client.arm64.Dockerfile.dockerignore
+  s_8a3ee4749a24b3::t_05cedd1af9fb10 1-9,12-13
+  s_8a3ee4749a24b3::t_e22de56f06e18d 10-11
+ant-build/master.arm64.Dockerfile
+  s_8a3ee4749a24b3::t_05cedd1af9fb10 1-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1ddd7349ded71852cad9307b6e1931ba757129db",
+  "prompts": {},
+  "sessions": {
+    "s_8a3ee4749a24b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b47-4ba5-7ee1-afe5-b9e4cfe7031f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yiyue.jc <yiyue.jc@antgroup.com>"
+    }
+  }
+}
