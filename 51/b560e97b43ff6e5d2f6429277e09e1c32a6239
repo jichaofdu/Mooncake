@@ -1,0 +1,37 @@
+mooncake-store/include/master_service.h
+  s_8a3ee4749a24b3::t_5a377d976bf3db 1671,1674
+  s_8a3ee4749a24b3::t_7f11e4f8551bd5 1673
+  s_8a3ee4749a24b3::t_9efe60f015e628 1672
+mooncake-store/src/master_service.cpp
+  s_8a3ee4749a24b3::t_f035932a98f3c4 9738,9777,9789
+  s_8a3ee4749a24b3::t_9efe60f015e628 495,9737,9739,9750-9751,9758,9764,9781-9785,9787-9788
+  s_8a3ee4749a24b3::t_5a377d976bf3db 9790
+  s_8a3ee4749a24b3::t_1ed74bafd7ab3a 9740-9749,9752-9757,9759-9763,9765-9776,9778-9780
+mooncake-store/include/master_config.h
+  s_8a3ee4749a24b3::t_9efe60f015e628 201,311,373,572,666,793,901,963-967,1250,1342,1457
+mooncake-store/src/master.cpp
+  s_8a3ee4749a24b3::t_9efe60f015e628 1344-1349,1607-1608
+mooncake-store/tests/ant_customization_test.cpp
+  s_8a3ee4749a24b3::t_85713d45b45a32 686,730-732
+  s_8a3ee4749a24b3::t_5a377d976bf3db 421-426,434-435,473-477,485-486,522-527,535-536,596-601,608-609,617-619,641-648
+  s_8a3ee4749a24b3::t_a0af15d989bc54 649,687-702,705-724,726-729,733-753
+  s_8a3ee4749a24b3::t_2a93df844d0854 703,725
+  s_8a3ee4749a24b3::t_12c726046e8142 419-420,427-433,436-472,478-484,487-521,528-534,537-595,602-607,610-616,620-640
+  s_8a3ee4749a24b3::t_d39136c59992c4 650,704
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "51b560e97b43ff6e5d2f6429277e09e1c32a6239",
+  "prompts": {},
+  "sessions": {
+    "s_8a3ee4749a24b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b47-4ba5-7ee1-afe5-b9e4cfe7031f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yiyue.jc <yiyue.jc@antgroup.com>"
+    }
+  }
+}
