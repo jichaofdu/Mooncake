@@ -1,0 +1,74 @@
+mooncake-store/tests/e2e/chaos_rand_test.cpp
+  s_8a3ee4749a24b3::t_0d404735427f35 6,109,111-114
+  s_8a3ee4749a24b3::t_ee6fda7ef77523 9,16
+  s_8a3ee4749a24b3::t_d95cacd9499a4e 103-108,110
+mooncake-common/etcd/etcd_wrapper.go
+  s_8a3ee4749a24b3::t_0d404735427f35 372-376,390-392
+mooncake-store/src/ha/leadership/backends/etcd/etcd_leader_coordinator.cpp
+  s_8a3ee4749a24b3::t_ee6fda7ef77523 17,143
+  s_8a3ee4749a24b3::t_0d404735427f35 203-204,210-219,255
+mooncake-store/tests/ha/leadership/master_view_lease_ttl_test.cpp
+  s_8a3ee4749a24b3::t_0d404735427f35 88-105,174-175
+  s_8a3ee4749a24b3::t_e7ac6dbfe285e5 1-22,24-28,33,36-37,42,50,52,65,69-79,87,106-124,127-157,160-168,179,181,183,185-189,191-209,218-220
+  s_8a3ee4749a24b3::t_4fbd4737ed85a3 23,29-32,34-35,56-64,66-68,80-86,125-126,158-159,190,210-217
+  s_8a3ee4749a24b3::t_2636e5e697ca78 38-41,43-49,51,53-55,169-173,176-178,180,182,184
+mooncake-store/include/ha/leadership/backends/etcd/etcd_leader_coordinator.h
+  s_8a3ee4749a24b3::t_ee6fda7ef77523 4,61
+mooncake-store/tests/CMakeLists.txt
+  s_8a3ee4749a24b3::t_e7ac6dbfe285e5 271-275
+  s_d519bc1234692a::t_7703e6fdee9876 41-45
+mooncake-store/tests/e2e/chaos_test.cpp
+  s_8a3ee4749a24b3::t_ee6fda7ef77523 9,16
+  s_8a3ee4749a24b3::t_0d404735427f35 6,164,166-169
+  s_8a3ee4749a24b3::t_70a26d751991f8 158-163,165
+docs/superpowers/specs/2026-11-30-master-view-lease-ttl.md
+  s_8a3ee4749a24b3::t_9d3ccdad9af975 1-8,10-19
+  s_8a3ee4749a24b3::t_60fdc6e2bbb12c 9,20-23
+mooncake-store/src/ha/leadership/backends/redis/redis_leader_coordinator.cpp
+  s_8a3ee4749a24b3::t_ee6fda7ef77523 16,132,247,354,417
+mooncake-store/tests/e2e/e2e_rand_test.cpp
+  s_8a3ee4749a24b3::t_0d404735427f35 6,71,73-76
+  s_8a3ee4749a24b3::t_ee6fda7ef77523 9,15
+  s_8a3ee4749a24b3::t_62f8c807463b26 65-70,72
+mooncake-store/include/ha/leadership/lease_config.h
+  s_8a3ee4749a24b3::t_ee6fda7ef77523 1-42
+mooncake-store/src/etcd_helper.cpp
+  s_8a3ee4749a24b3::t_0d404735427f35 221-226,229-232,238,548-554
+mooncake-store/include/etcd_helper.h
+  s_8a3ee4749a24b3::t_0d404735427f35 107-111
+mooncake-store/include/ha/leadership/backends/redis/redis_leader_coordinator.h
+  s_8a3ee4749a24b3::t_ee6fda7ef77523 4,72
+mooncake-store/tests/ha/leadership/high_availability_test.cpp
+  s_8a3ee4749a24b3::t_ee6fda7ef77523 378
+docs/superpowers/plans/2026-11-30-master-view-lease-ttl.md
+  s_8a3ee4749a24b3::t_ab9608ddf9436b 7
+  s_8a3ee4749a24b3::t_9d3ccdad9af975 1-2,4-6,8-16,18-32,37-39,44-45
+  s_8a3ee4749a24b3::t_0192c60eb6e527 3,17,33-36,40-43,46-57
+ant-build/README.txt
+  s_8a3ee4749a24b3::t_4fbd4737ed85a3 41-54
+  s_8a3ee4749a24b3::t_24ea3e635a2794 55-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "183a1c4eaca1c118ad2866ebcf58969913ec2492",
+  "prompts": {},
+  "sessions": {
+    "s_8a3ee4749a24b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b47-4ba5-7ee1-afe5-b9e4cfe7031f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yiyue.jc <yiyue.jc@antgroup.com>"
+    },
+    "s_d519bc1234692a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b6c-bf7c-7de1-a009-0adb37ad220c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yiyue.jc <yiyue.jc@antgroup.com>"
+    }
+  }
+}
