@@ -1,0 +1,24 @@
+mooncake-store/tests/file_storage_test.cpp
+  s_12a8cd02204afd::t_8a70ba8a9473db 172-178,180-274,279,281-284,289-331,342,344-355
+  s_12a8cd02204afd::t_d54d381edc21f1 179,275-276,280
+  s_12a8cd02204afd::t_dd41353df3e38f 277-278
+  s_12a8cd02204afd::t_8fb76388b53fb6 285-288,332-333,336-337
+  s_12a8cd02204afd::t_75bd2c5e73202b 334-335,338-341,343
+  s_12a8cd02204afd::t_412edbf68c5b11 2086-2119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "210978ef33fc952edab9879c7598bf4628bca6ef",
+  "prompts": {},
+  "sessions": {
+    "s_12a8cd02204afd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bb8-49aa-7042-9822-5533070bdbe3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yiyue.jc <yiyue.jc@antgroup.com>"
+    }
+  }
+}
