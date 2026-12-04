@@ -1,0 +1,62 @@
+mooncake-store/tests/numa_segment_integration_test.cpp
+  s_12a8cd02204afd::t_1f27f7abc7d15b 1-66,69,100-199
+  s_12a8cd02204afd::t_17f60e039ac523 67-68,70-90,93-95,99
+  s_12a8cd02204afd::t_0cb3b7fc79bffa 91-92,96-98
+mooncake-store/include/common/client_buffer_allocation.h
+  s_12a8cd02204afd::t_748e64e675b081 83-86
+mooncake-store/src/config/client_numa_config.cpp
+  s_12a8cd02204afd::t_748e64e675b081 17-18
+mooncake-store/tests/CMakeLists.txt
+  s_12a8cd02204afd::t_ff408390caa75a 564-566
+  s_12a8cd02204afd::t_1f27f7abc7d15b 73-76
+  s_12a8cd02204afd::t_481462b1f95758 557-563,567
+mooncake-common/include/environment_variables.h
+  s_12a8cd02204afd::t_748e64e675b081 91
+mooncake-store/src/common/mmap_buffer.cpp
+  s_12a8cd02204afd::t_748e64e675b081 5,475-479,486-487,491-492
+  s_12a8cd02204afd::t_058b93720d0fdc 502-504
+  s_12a8cd02204afd::t_17f60e039ac523 460-474
+  s_12a8cd02204afd::t_0cb3b7fc79bffa 459
+mooncake-store/src/config/client_numa_config.h
+  s_12a8cd02204afd::t_748e64e675b081 9
+mooncake-store/tests/numa_segment_policy_test.cpp
+  s_12a8cd02204afd::t_0cb3b7fc79bffa 42,45
+  s_12a8cd02204afd::t_e176b1728bbda9 134
+  s_c133085e0ddd01::t_dd5b310f88b37e 153,155-167,169-170,172,175-185
+  s_12a8cd02204afd::t_7399d53cc18aaa 174,204
+  s_12a8cd02204afd::t_4a611c9d8ec529 218
+  s_12a8cd02204afd::t_fdb33dfc0ac950 1-28,31-40,43,56-107,110-133,135-152,154,168,171,173,205-217,219-225
+  s_12a8cd02204afd::t_ff408390caa75a 29-30,41,44,46-55,108-109,186-203
+docs/source/deployment/mooncake-store-deployment-guide.md
+  s_12a8cd02204afd::t_4c4c9d8787b44f 1577,1590-1593,1598-1606
+  s_12a8cd02204afd::t_4ff45962a3e8ac 1607
+  s_12a8cd02204afd::t_17f60e039ac523 1594-1597
+mooncake-store/tests/client_numa_config_test.cpp
+  s_c133085e0ddd01::t_dd5b310f88b37e 128-132,136
+  s_12a8cd02204afd::t_058b93720d0fdc 141-143
+  s_12a8cd02204afd::t_2ff91810699d3b 96-127,133-135,137-140,144-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0bb57459df646507153e9c5915db9b36f4c4f95a",
+  "prompts": {},
+  "sessions": {
+    "s_12a8cd02204afd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bb8-49aa-7042-9822-5533070bdbe3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yiyue.jc <yiyue.jc@antgroup.com>"
+    },
+    "s_c133085e0ddd01": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fc3-9acf-7fc2-af32-1d763cafd713",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  }
+}
